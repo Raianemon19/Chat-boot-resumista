@@ -1,21 +1,21 @@
 # 🤖 Chatbot com Wikipedia + Groq + LangChain
 
-Projeto desenvolvido utilizando Python, LangChain, FAISS e integração com a API da Groq utilizando o modelo Llama 3.3.
+Um chatbot inteligente desenvolvido em Python utilizando IA generativa com o modelo Llama 3.3 da Groq, integrado com LangChain e sistema RAG (Retrieval-Augmented Generation).
 
-O chatbot realiza buscas automáticas na Wikipedia, cria um sistema RAG simples e responde perguntas com base no conteúdo encontrado.
+O projeto realiza buscas automáticas na Wikipedia, processa o conteúdo e responde perguntas de forma contextualizada utilizando inteligência artificial.
 
 ---
 
 # 🚀 Funcionalidades
 
-- 🔎 Busca automática na Wikipedia
-- 🧠 IA utilizando Llama 3.3 (Groq)
-- 📚 Sistema RAG com LangChain
-- 💾 Embeddings com HuggingFace
-- 🗂️ Banco vetorial FAISS
-- 📝 Histórico de conversa
-- ⚠️ Tratamento de erros
-- 📦 Estrutura profissional para GitHub
+✅ Busca automática na Wikipedia  
+✅ Integração com IA da Groq (Llama 3.3)  
+✅ Sistema RAG com LangChain  
+✅ Embeddings com HuggingFace  
+✅ Banco vetorial FAISS  
+✅ Histórico de conversa  
+✅ Tratamento de erros  
+✅ Estrutura profissional para GitHub  
 
 ---
 
@@ -27,7 +27,7 @@ O chatbot realiza buscas automáticas na Wikipedia, cria um sistema RAG simples 
 - FAISS
 - HuggingFace Embeddings
 - Wikipedia API
-- Git/GitHub
+- Git e GitHub
 
 ---
 
